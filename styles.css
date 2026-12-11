@@ -1,5 +1,5 @@
 /* Hallmark · shape: Index-First (swapped from the draw's Conversational FAQ: a showcase is a list of work, not questions) · genre: editorial · theme: Grid (deal 1/3, seed personal-project-portfolio-showcase-17ea·f3a46f79·2026-12-11·r0) · job: hire · draw: d09c98
- * hero: Stage, reversed (the head across twelve columns, the ultramarine field bleeding off the right edge as the visual; swapped from Corridor, which centres the head and Grid never centres) · nav: edge-aligned, a wordmark and two links (swapped from a banner over a bar: there is no announcement) · footer: mast · imagery: screenshots 7 (from each project's own repo, sample and demo data) · signature: the name in one poster line, overprinting into the ultramarine field at the column-7 line
+ * hero: Stage, reversed (the head across twelve columns, the ultramarine field bleeding off the right edge as the visual; swapped from Corridor, which centres the head and Grid never centres) · nav: edge-aligned, a wordmark and two links (swapped from a banner over a bar: there is no announcement) · footer: mast · imagery: screenshots 11 (Clearhead and homenet from their repos; ICFR and Vela captured from their demo and a sample profile) · signature: the name in one poster line, overprinting into the ultramarine field at the column-7 line
  * axes: light/grotesk-sans/cool · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, product screenshots stay in colour inside duotone slots; exempted data-kind="product" from the photo treatment so the apps show as they are */
 @import url("./tokens.css");
@@ -81,7 +81,7 @@
 figure { margin: 0; display: grid; gap: var(--space-sm); align-content: start; min-width: 0; }
 figcaption { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
 .shot { aspect-ratio: var(--ratio, 16 / 10); }
-.shot > img { object-fit: contain; }
+.shot > img { object-fit: cover; object-position: left top; }
 .shot--fill { aspect-ratio: auto; height: 100%; }
 .shot--fill > img { object-fit: cover; object-position: left top; }
 
@@ -101,6 +101,15 @@ figcaption { font-size: var(--text-sm); font-weight: 500; color: var(--color-mut
 .bento__b { grid-column: 9 / 13; }
 .bento__c { grid-column: 1 / 6; }
 .bento__d { grid-column: 6 / 13; }
+
+/* side cases: the head block held on four columns beside the screens */
+.case--well { background: var(--color-paper-2); }
+.side { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); align-items: start; }
+.side__head { grid-column: 1 / 5; grid-row: 1; position: sticky; top: var(--space-xl); display: grid; gap: var(--space-lg); }
+.side__head .muted { font-size: var(--text-sm); max-width: 40ch; }
+.side__body { grid-column: 5 / 13; grid-row: 1; display: grid; gap: var(--space-2xl); }
+.side--mirror .side__head { grid-column: 9 / 13; }
+.side--mirror .side__body { grid-column: 1 / 9; }
 
 /* footer */
 .footer { padding-block: var(--section-gap-s) var(--space-2xl); background: var(--color-paper-2); }
@@ -127,4 +136,6 @@ figcaption { font-size: var(--text-sm); font-weight: 500; color: var(--color-mut
   .bento figure { grid-column: 1 / -1; }
   .bento .shot--fill { height: auto; aspect-ratio: 4 / 3; }
   .footer__links, .footer__legal { grid-column: 1 / -1; }
+  .side__head, .side--mirror .side__head { position: static; grid-column: 1 / -1; grid-row: 1; }
+  .side__body, .side--mirror .side__body { grid-column: 1 / -1; grid-row: 2; }
 }
