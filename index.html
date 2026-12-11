@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karthik’s projects</title>
-  <meta name="description" content="Seven projects by Karthik, from a getting-things-done app to Linux on a phone.">
+  <meta name="description" content="Six projects by Karthik, from a getting-things-done app to a health dashboard.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
@@ -29,13 +29,13 @@
       <h1 class="hero__head" id="hero-head">Karthik’s projects</h1>
       <p class="hero__head hero__overprint" aria-hidden="true">Karthik’s projects</p>
       <div class="hero__text">
-        <p class="lead">Seven projects, from a getting&#8209;things&#8209;done app to Linux on a phone.</p>
+        <p class="lead">Six projects, from a getting&#8209;things&#8209;done app to a health dashboard.</p>
         <div class="actions">
           <a class="btn btn--primary" href="#index">Browse the index</a>
           <a class="btn btn--secondary" href="https://github.com/emailkb">GitHub profile</a>
         </div>
       </div>
-      <p class="hero__fact"><span class="figure">7</span><span>projects, two of them open source</span></p>
+      <p class="hero__fact"><span class="figure">6</span><span>projects, two of them open source</span></p>
     </section>
 
     <section class="index" id="index" aria-labelledby="index-head">
@@ -43,7 +43,7 @@
         <h2 id="index-head">Every project, newest first</h2>
         <ol class="rows">
           <li class="row">
-            <h3>ICFR</h3>
+            <h3><a href="#icfr">ICFR</a></h3>
             <p>Strategy pack for an internal&#8209;audit agent swarm, with an interactive React walkthrough.</p>
             <dl class="row__meta"><dt class="visually-hidden">Language</dt><dd>JavaScript</dd><dt class="visually-hidden">Updated</dt><dd><time datetime="2026-12">Dec 2026</time></dd><dt class="visually-hidden">Source</dt><dd class="muted">Private</dd></dl>
           </li>
@@ -63,21 +63,40 @@
             <dl class="row__meta"><dt class="visually-hidden">Language</dt><dd>JavaScript, Python</dd><dt class="visually-hidden">Updated</dt><dd><time datetime="2026-12">Dec 2026</time></dd><dt class="visually-hidden">Source</dt><dd><a href="https://github.com/emailkb/homenet">Source on GitHub</a></dd></dl>
           </li>
           <li class="row">
-            <h3>LG&#8209;G7&#8209;linux</h3>
-            <p>Porting postmarketOS, mainline Linux, to an LG G7 ThinQ.</p>
-            <dl class="row__meta"><dt class="visually-hidden">Language</dt><dd>Shell and notes</dd><dt class="visually-hidden">Updated</dt><dd><time datetime="2026-12">Dec 2026</time></dd><dt class="visually-hidden">Source</dt><dd class="muted">Private</dd></dl>
-          </li>
-          <li class="row">
             <h3>profiler</h3>
             <p>An adaptive interviewer that draws out a person’s experience, one real situation at a time.</p>
             <dl class="row__meta"><dt class="visually-hidden">Language</dt><dd>TypeScript</dd><dt class="visually-hidden">Updated</dt><dd><time datetime="2026-11">Nov 2026</time></dd><dt class="visually-hidden">Source</dt><dd class="muted">Private</dd></dl>
           </li>
           <li class="row">
-            <h3>Vela&#8209;V2</h3>
+            <h3><a href="#vela">Vela&#8209;V2</a></h3>
             <p>A single&#8209;page health dashboard.</p>
             <dl class="row__meta"><dt class="visually-hidden">Language</dt><dd>JavaScript</dd><dt class="visually-hidden">Updated</dt><dd><time datetime="2026-08">Aug 2026</time></dd><dt class="visually-hidden">Source</dt><dd class="muted">Private</dd></dl>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <section class="case case--well" id="icfr" aria-labelledby="icfr-head">
+      <div class="container side">
+        <div class="side__head">
+          <h2 id="icfr-head">ICFR, an audit agent swarm</h2>
+          <p class="lead">Bots draft and test financial controls; named people decide and sign.</p>
+          <p class="muted">The source is private. These screens come from its demo workspace, where the company, people and figures are fictional.</p>
+        </div>
+        <div class="side__body">
+          <figure>
+            <div class="shot" data-slot="icfr-overview" data-kind="product" data-alt="ICFR overview" style="--ratio: 1784 / 1125">
+              <img src="images/icfr-overview.jpg" width="1784" height="1125" alt="ICFR overview: controls in scope, tests complete, open exceptions and the packets waiting for a human" loading="lazy">
+            </div>
+            <figcaption>The overview, for a fictional company’s fourth quarter</figcaption>
+          </figure>
+          <figure>
+            <div class="shot" data-slot="icfr-graph" data-kind="product" data-alt="ICFR control graph" style="--ratio: 1784 / 1125">
+              <img src="images/icfr-graph.jpg" width="1784" height="1125" alt="ICFR control graph: each control with its process, risk, assertion, owner and status" loading="lazy">
+            </div>
+            <figcaption>The control graph links each control to its risk, owner and evidence</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -149,6 +168,30 @@
           </figure>
         </div>
         <p class="case__note">Screenshots from homenet’s demo mode. Every device and number in them is invented.</p>
+      </div>
+    </section>
+
+    <section class="case" id="vela" aria-labelledby="vela-head">
+      <div class="container side side--mirror">
+        <div class="side__head">
+          <h2 id="vela-head">Vela, a calm health dashboard</h2>
+          <p class="lead">Supplements, nutrition, cycle, labs and strength in one place, with an evidence grade on every suggestion.</p>
+          <p class="muted">The source is private. These screens use a sample profile.</p>
+        </div>
+        <div class="side__body">
+          <figure>
+            <div class="shot" data-slot="vela-today" data-kind="product" data-alt="Vela Today screen" style="--ratio: 1784 / 1125">
+              <img src="images/vela-today.jpg" width="1784" height="1125" alt="Vela's Today screen: supplements by time of day, today's movement and a mood check-in" loading="lazy">
+            </div>
+            <figcaption>Today, set up with a sample profile</figcaption>
+          </figure>
+          <figure>
+            <div class="shot" data-slot="vela-evidence" data-kind="product" data-alt="Vela evidence library" style="--ratio: 1784 / 1125">
+              <img src="images/vela-evidence.jpg" width="1784" height="1125" alt="Vela's evidence library: research summaries graded strong, moderate or emerging, with sources" loading="lazy">
+            </div>
+            <figcaption>The evidence library, with sources for every grade</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>
